@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CACULATORY PRO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <section id="welcome" class="screen welcome">
+    <div class="logo">C<span>+</span></div>
+    <h1>CACULATORY <span>PRO</span></h1>
+    <p>Your world of smart calculations.</p>
+    <button onclick="showScreen('login')">GET STARTED →</button>
+  </section>
+
+  <section id="login" class="screen hidden">
+    <div class="login-box">
+      <div class="logo small">C<span>+</span></div>
+      <h1>Welcome Back!</h1>
+      <p>Enter your details to continue.</p>
+      <input id="username" placeholder="Your name">
+      <input id="email" type="email" placeholder="Your Gmail address">
+      <button onclick="login()">CONTINUE</button>
+      <small>Demo login. Connect Google Identity Services for real Gmail authentication.</small>
+    </div>
+  </section>
+
+  <section id="dashboard" class="screen hidden">
+    <header>
+      <div>
+        <small>WELCOME BACK</small>
+        <h2 id="userName">User 👋</h2>
+      </div>
+      <button class="pro-badge" onclick="togglePro()">PRO ✦</button>
+    </header>
+
+    <div class="hero">
+      <small>YOUR SMART CALCULATION SPACE</small>
+      <h1>CACULATORY<br>PRO</h1>
+      <p>Calculate anything. Anytime.</p>
+    </div>
+
+    <h3>Explore Tools</h3>
+    <div class="tools">
+      <button onclick="openTool('basic')">🧮<span>Basic Calculator</span></button>
+      <button onclick="openTool('scientific')">🔬<span>Scientific</span></button>
+      <button onclick="openTool('percentage')">📊<span>Percentage</span></button>
+      <button onclick="openTool('bmi')">⚖️<span>BMI Calculator</span></button>
+      <button onclick="openTool('age')">🎂<span>Age Calculator</span></button>
+      <button onclick="openTool('currency')">💱<span>Currency</span></button>
+      <button onclick="openTool('history')">📜<span>History</span></button>
+      <button onclick="openTool('pro')">👑<span>PRO Tools</span></button>
+    </div>
+
+    <button class="logout" onclick="logout()">LOG OUT</button>
+  </section>
+
+  <section id="tool" class="screen hidden">
+    <header>
+      <button class="back" onclick="showScreen('dashboard')">←</button>
+      <h2 id="toolTitle">Calculator</h2>
+      <button class="pro-badge" onclick="togglePro()">PRO</button>
+    </header>
+
+    <div id="toolContent"></div>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
